@@ -1,0 +1,117 @@
+
+/* STYLE GENERAL */
+body {
+    background-color: #eeeeee;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 30px;
+}
+
+button {
+    display: block;
+    margin: 20px auto;
+    padding: 12px 25px;
+    background-color: #a6c957;
+    color: black;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+@media print {
+    button {
+        display: none;
+    }
+}
+
+
+/* CV */
+.cv {
+    width: 850px;
+    margin: auto;
+    display: flex;
+    background-color: #292c29;
+}
+
+/* PARTIE GAUCHE */
+.gauche {
+    width: 35%;
+    background-color: #e5e5e5;
+    padding: 30px;
+    color: #333333;
+}
+
+/* PHOTO */
+img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    display: block;
+    margin: 10px auto 30px;
+}
+
+/* PARTIE DROITE */
+.droite {
+    width: 70%;
+    padding: 35px;
+    color: white;
+}
+
+/* NOM */
+h1 {
+    color: #a6c957;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+/* PROFESSION */
+h2 {
+    font-size: 17px;
+    color: #cccccc;
+    font-weight: normal;
+}
+
+/* TITRES */
+h3 {
+    font-size: 17px;
+    margin-top: 30px;
+    padding: 5px;
+}
+
+/* TITRES A GAUCHE */
+.gauche h3 {
+    color: #333333;
+    border-bottom: 2px solid #a6c957;
+}
+
+/* TITRES A DROITE */
+.droite h3 {
+    background-color: #a6c957;
+    color: #222222;
+}
+
+/* TEXTES */
+p {
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .cv {
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .gauche, .droite {
+        width: auto;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+}

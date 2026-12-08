@@ -1,0 +1,4 @@
+
+function telechargerCV() {
+    window.print();
+}
